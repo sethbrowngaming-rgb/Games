@@ -1,1 +1,10 @@
 # Games
+
+One folder per game I make. Each folder is a playable demo with its full source code, so you can see
+how a game's code is put together and learn from it. Feel free to read, run and borrow ideas.
+
+| Game | What it is | Engine |
+|------|------------|--------|
+| [Tidebound: The Salt-Glass Archivist](Tidebound/) | A tidal survival sim: walk the seabed as the sea drains, then get home before the flood. | Godot 4 |
+
+More demos will be added here as I make them.
