@@ -1,0 +1,64 @@
+1
+00:00:01,000 --> 00:00:10,707
+This is Sub-Zero Signal, a low-poly survival horror game about listening. It's 1984, and you're the last operator at Kestrel Polar Station.
+
+2
+00:00:11,900 --> 00:00:23,875
+The station's boiler won't survive a fourth night. To get out, you need four magnetic tapes, each holding one digit of an evacuation cipher, a working relay dish, and enough power to send it.
+
+3
+00:00:25,000 --> 00:00:33,317
+There's no on-screen HUD. Your wristwatch shows the day, the time, and how long until the weather turns. The radio is your compass.
+
+4
+00:00:34,433 --> 00:00:44,640
+Sweep the band and you'll pick up carriers: an emergency transmitter, a radio mast, supply pods dropped each day. Hold a signal steady, and the lock lamp lights up.
+
+5
+00:00:45,767 --> 00:00:53,312
+Every lock pencils a bearing onto your field map. Take a second one from somewhere else, and where the lines cross is where you need to go.
+
+6
+00:00:54,667 --> 00:00:59,483
+The outbuildings are full of salvage: scrap wire, vacuum tubes, and copper coils.
+
+7
+00:01:03,567 --> 00:01:14,108
+At the workbench, salvage becomes gear. A fuse for the Ice Core Shed breaker, flares, a warmer parka, a stronger antenna, or a cable bridge across the crevasse.
+
+8
+00:01:15,667 --> 00:01:20,478
+Solder the fuse into the breaker, the lights come back on, and the first tape is yours.
+
+9
+00:01:21,667 --> 00:01:40,112
+When the storm rolls in, so do the Frost-Wraiths. They're blind and deaf, but they hunt heat and radio noise. Your heater, your radio, even running, all make you brighter to them. A flare is a thermal decoy, and a direct hit blinds a wraith for eight seconds. Then go cold: heater off, crouch, and keep still.
+
+10
+00:01:41,233 --> 00:01:55,582
+At night, the blizzard drops to forty below, and the wraiths close in on the station. The generator splits its power between heaters that keep you alive, and static wards that stop the frost from breaking the windows. You can't max out both.
+
+11
+00:01:56,700 --> 00:02:02,651
+If the wards hold, sleep. The station keeps watch until dawn, and every dawn saves your progress.
+
+12
+00:02:04,367 --> 00:02:09,628
+Back at the mainframe, each tape takes generator power to decode, one digit at a time.
+
+13
+00:02:10,967 --> 00:02:17,272
+Relay Alpha has to be rewired by hand, out past the crevasse, usually with the weather closing in.
+
+14
+00:02:20,633 --> 00:02:28,480
+And on the worst nights, something bigger circles you in the whiteout. Look at it, and it drains your batteries. So don't. Track it by sound.
+
+15
+00:02:29,600 --> 00:02:36,446
+With all four digits and a working dish, you transmit. It takes twenty seconds, and every wraith on the plateau hears it.
+
+16
+00:02:37,567 --> 00:02:44,663
+Hold out, and a plane comes at first light. That's Sub-Zero Signal, the First Three Days demo, for PC and mobile.
+
