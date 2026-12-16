@@ -1,0 +1,155 @@
+class_name Levels
+extends RefCounted
+## Sector layouts. Map legend:  # wall   . floor   ~ knee-deep water   D magnetic door
+## Cells are [column, row]. freq 0 means a physical object you can see without the tuner.
+
+static func get_sector(n: int) -> Dictionary:
+	match n:
+		1: return intake_hall()
+		2: return tape_vault()
+		3: return rooftop()
+	return intake_hall()
+
+static func intake_hall() -> Dictionary:
+	return {
+		"id": 1, "name": "THE INTAKE HALL", "blurb": "Wide corridors, plenty of batteries, one Static.",
+		"time": 270.0, "outdoor": false, "lock_time": 3.0, "hunt_speed": 3.9,
+		"map": [
+			"#######################",
+			"#.....#.........#.....#",
+			"#.....#.........#.....#",
+			"#.....#..##.##..#.....#",
+			"#........##.##..#.....#",
+			"#.....#..##.##..#.....#",
+			"###.###.........###D###",
+			"#.....#.........#.....#",
+			"#.....####...####.....#",
+			"#........#...#........#",
+			"#.....##.......##.....#",
+			"#.....##..~~~..##.....#",
+			"###.####.~~~~~.####.###",
+			"#.......~~~~~~~.......#",
+			"#.......~~~~~~~.......#",
+			"#.......~~~~~~~.......#",
+			"#######################",
+		],
+		"elevator": [2, 2],
+		"items": [
+			{"kind": "keycard", "cell": [20, 14], "freq": 103.2},
+			{"kind": "copper", "cell": [12, 1], "freq": 105.1, "amount": 3},
+			{"kind": "copper", "cell": [2, 10], "freq": 0.0, "amount": 2},
+			{"kind": "copper", "cell": [20, 9], "freq": 100.4, "amount": 3},
+			{"kind": "copper", "cell": [4, 15], "freq": 106.3, "amount": 3},
+			{"kind": "battery", "cell": [5, 7], "freq": 0.0},
+			{"kind": "battery", "cell": [15, 5], "freq": 0.0},
+			{"kind": "battery", "cell": [1, 13], "freq": 0.0},
+			{"kind": "battery", "cell": [21, 10], "freq": 0.0},
+			{"kind": "tape", "cell": [14, 15], "freq": 102.3},
+			{"kind": "tape", "cell": [21, 4], "freq": 104.6},
+			{"kind": "log", "cell": [7, 1], "freq": 98.8, "id": 1},
+			{"kind": "log", "cell": [2, 14], "freq": 97.6, "id": 2},
+			{"kind": "log", "cell": [17, 1], "freq": 99.9, "id": 3},
+		],
+		"doors": [{"cell": [19, 6], "freq": 99.5}],
+		"transmitter": {"cell": [19, 2], "freq": 101.7},
+		"breakers": [[15, 7]],
+		"junctions": [{"cell": [11, 15], "radius": 1.7, "phase": 1.0}],
+		"statics": [{"freq": 93.6, "path": [[11, 2], [14, 2], [14, 7], [8, 7], [8, 2]]}],
+		"repeaters": [],
+	}
+
+static func tape_vault() -> Dictionary:
+	return {
+		"id": 2, "name": "THE TAPE VAULT", "blurb": "Flooded archives, a fuse reroute, and a payphone that rings.",
+		"time": 300.0, "outdoor": false, "lock_time": 2.6, "hunt_speed": 4.05,
+		"map": [
+			"#########################",
+			"#.....#.................#",
+			"#.....#.##.##.##.##.###.#",
+			"#.....#.##.##.##.##.###.#",
+			"#.......................#",
+			"###.###.##.##.##.##.###.#",
+			"#~~~~~#.##.##.##.##.###.#",
+			"#~~~~~#.................#",
+			"#~~~~~#########.#########",
+			"#~~~~~~~~~~~~~#.#.......#",
+			"#~~~~~~~~~~~~~#.#.......#",
+			"###~#######~~~#.#.......#",
+			"#~~~~~~~#..~~~~.D.......#",
+			"#~~~~~~~#..~~~~.#.......#",
+			"#~~~~~~~#..~~~~.#########",
+			"#~~~~~~~...~~~~.........#",
+			"#~~~~~~~#..~~~~.......#.#",
+			"#~~~~~~~#..~~~~.......#.#",
+			"#########################",
+		],
+		"elevator": [2, 2],
+		"items": [
+			{"kind": "keycard", "cell": [2, 16], "freq": 105.5},
+			{"kind": "copper", "cell": [10, 4], "freq": 0.0, "amount": 2},
+			{"kind": "copper", "cell": [18, 7], "freq": 104.0, "amount": 3},
+			{"kind": "copper", "cell": [23, 15], "freq": 100.2, "amount": 4},
+			{"kind": "copper", "cell": [1, 13], "freq": 107.1, "amount": 3},
+			{"kind": "battery", "cell": [7, 4], "freq": 0.0},
+			{"kind": "battery", "cell": [10, 13], "freq": 0.0},
+			{"kind": "battery", "cell": [17, 17], "freq": 0.0},
+			{"kind": "battery", "cell": [23, 7], "freq": 0.0},
+			{"kind": "tape", "cell": [12, 16], "freq": 102.0},
+			{"kind": "tape", "cell": [19, 4], "freq": 106.8},
+			{"kind": "log", "cell": [12, 1], "freq": 98.1, "id": 4},
+			{"kind": "log", "cell": [1, 8], "freq": 99.3, "id": 5},
+			{"kind": "log", "cell": [22, 9], "freq": 101.2, "id": 6},
+		],
+		"doors": [{"cell": [16, 12], "freq": 97.9}],
+		"transmitter": {"cell": [21, 11], "freq": 103.9},
+		"fusebox": {"cell": [23, 16], "hint_cell": [20, 17], "hint_freq": 100.8},
+		"breakers": [[15, 9]],
+		"junctions": [{"cell": [11, 10], "radius": 1.5, "phase": 0.0}],
+		"statics": [{"freq": 92.8, "path": [[8, 1], [23, 1], [23, 7], [7, 7], [7, 4], [7, 1]]}],
+		"repeaters": [{"freq": 95.4, "cell": [5, 17]}],
+	}
+
+static func rooftop() -> Dictionary:
+	return {
+		"id": 3, "name": "THE ROOFTOP SPIRE", "blurb": "Two Statics on two frequencies. Hold three carriers. Call the boats.",
+		"time": 240.0, "outdoor": true, "lock_time": 2.3, "hunt_speed": 4.15,
+		"map": [
+			"#####################",
+			"#...................#",
+			"#.###....~~~....###.#",
+			"#.###....~~~....###.#",
+			"#...................#",
+			"#...................#",
+			"#....##.......##....#",
+			"#....##..###..##....#",
+			"#~~......###......~~#",
+			"#~~......###......~~#",
+			"#~~...............~~#",
+			"#....##.......##....#",
+			"#....##.......##....#",
+			"#...................#",
+			"#.###....~~~....###.#",
+			"#.###....~~~....###.#",
+			"#...................#",
+			"#...................#",
+			"#####################",
+		],
+		"elevator": [2, 17],
+		"items": [
+			{"kind": "battery", "cell": [1, 5], "freq": 0.0},
+			{"kind": "battery", "cell": [19, 13], "freq": 0.0},
+			{"kind": "copper", "cell": [19, 17], "freq": 103.0, "amount": 4},
+			{"kind": "tape", "cell": [10, 1], "freq": 105.8},
+			{"kind": "log", "cell": [19, 1], "freq": 100.0, "id": 7},
+			{"kind": "log", "cell": [1, 1], "freq": 104.4, "id": 8},
+		],
+		"doors": [],
+		"console": {"cell": [10, 10], "carriers": [98.6, 103.3, 106.1]},
+		"breakers": [[6, 10]],
+		"junctions": [{"cell": [18, 9], "radius": 1.6, "phase": 2.0}],
+		"statics": [
+			{"freq": 91.7, "path": [[4, 4], [16, 4], [16, 13], [4, 13]]},
+			{"freq": 94.9, "path": [[19, 16], [19, 1], [1, 1], [1, 16]]},
+		],
+		"repeaters": [],
+	}
