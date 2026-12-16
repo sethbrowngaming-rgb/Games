@@ -1,0 +1,184 @@
+1
+00:00:00,450 --> 00:00:06,199
+This is Echoes of the Dead Channel, a survival horror demo made in Godot 4.7.
+
+2
+00:00:06,199 --> 00:00:11,202
+A broadcast station went underwater, but it never went off the air.
+
+3
+00:00:12,417 --> 00:00:14,937
+Every run starts in the Safe Booth.
+
+4
+00:00:14,937 --> 00:00:19,257
+At the workbench, copper becomes tape decoys and EMP flares.
+
+5
+00:00:19,257 --> 00:00:25,017
+Vacuum tubes from recovered broadcast tapes buy permanent upgrades for your rig.
+
+6
+00:00:25,017 --> 00:00:27,393
+Then you pick a sector and go in.
+
+7
+00:00:28,617 --> 00:00:37,022
+Everything you need is on the rig in your hand: frequency, battery, health, gear, and the time left before the Dead Air comes.
+
+8
+00:00:37,022 --> 00:00:40,158
+You tune with the mouse wheel, or with Z and C.
+
+9
+00:00:41,383 --> 00:00:47,002
+Things only exist on their own frequency. The top of the band is salvage.
+
+10
+00:00:47,002 --> 00:00:51,852
+Sweep up to 105.1 and a spool of copper fades into the hallway.
+
+11
+00:00:51,852 --> 00:00:54,546
+Walk over, press E, and it's yours.
+
+12
+00:00:55,750 --> 00:00:58,349
+Reel logs hide in the middle of the band.
+
+13
+00:00:58,349 --> 00:01:02,406
+They're recordings from June, the last engineer in the building.
+
+14
+00:01:03,010 --> 00:01:08,357
+[June, on the reel] June Halloway, night engineer, KDCH. The dam siren started at eleven forty.
+
+15
+00:01:08,357 --> 00:01:13,918
+I'm keeping us on the air. If people can hear a voice, they'll walk toward it.
+
+16
+00:01:13,918 --> 00:01:15,273
+Toward high ground.
+
+17
+00:01:16,017 --> 00:01:20,414
+The bottom of the band is where they are. This hallway looks empty.
+
+18
+00:01:20,414 --> 00:01:23,105
+Drop to 94 and it isn't. That's a Static.
+
+19
+00:01:23,105 --> 00:01:26,321
+You can only see it while you're listening to it.
+
+20
+00:01:27,550 --> 00:01:32,832
+But listening goes both ways. Hold its exact frequency and it locks onto you.
+
+21
+00:01:32,832 --> 00:01:38,046
+When the rig turns red, it's coming. Hit Space to de-tune, and it loses you.
+
+22
+00:01:39,283 --> 00:01:43,324
+If one is sitting on your route, throw a magnetic tape decoy.
+
+23
+00:01:43,324 --> 00:01:48,094
+It plays a signal back, and the Static goes to investigate that instead.
+
+24
+00:01:49,317 --> 00:01:53,974
+Gain boosts your receiver so you can see them farther down a corridor.
+
+25
+00:01:53,974 --> 00:01:57,701
+It burns battery much faster, so use it in short bursts.
+
+26
+00:01:58,917 --> 00:02:02,860
+Each sector is built around a sub-station transmitter.
+
+27
+00:02:02,860 --> 00:02:05,490
+First find the keycard, up at 103.2.
+
+28
+00:02:05,490 --> 00:02:09,726
+Then match the magnetic lock's frequency to open the door.
+
+29
+00:02:09,726 --> 00:02:15,130
+Last, tune to the transmitter itself and hold until the signal comes back.
+
+30
+00:02:17,517 --> 00:02:19,099
+Sector two is flooded.
+
+31
+00:02:19,099 --> 00:02:26,580
+Water slows you down, and where a broken junction box touches it, the water goes live every few seconds.
+
+32
+00:02:26,580 --> 00:02:29,314
+Watch the arcs and time your crossing.
+
+33
+00:02:30,550 --> 00:02:32,219
+That payphone is ringing.
+
+34
+00:02:32,219 --> 00:02:38,092
+The Repeater copies human voices, and it waits next to the phone for somebody to answer.
+
+35
+00:02:38,092 --> 00:02:42,497
+If something down here sounds friendly, check the frequency first.
+
+36
+00:02:43,717 --> 00:02:45,862
+Some power is on a dead circuit.
+
+37
+00:02:45,862 --> 00:02:50,421
+The breaker order is written on the wall, but only on one frequency.
+
+38
+00:02:50,421 --> 00:02:53,573
+Find it, then throw the switches in that order.
+
+39
+00:02:54,783 --> 00:03:01,746
+Stay too long and the Dead Air arrives: a wall of static fog that fills the sector from the far end in.
+
+40
+00:03:01,746 --> 00:03:05,194
+You can't fight this one. You run for the elevator.
+
+41
+00:03:06,417 --> 00:03:12,206
+The last sector is the rooftop spire, in a thunderstorm, with Statics walking the roof.
+
+42
+00:03:12,206 --> 00:03:17,595
+At the console you lock three carrier frequencies, in order, while they close in.
+
+43
+00:03:19,450 --> 00:03:23,247
+Hold the third carrier, and the evacuation beacon goes out.
+
+44
+00:03:28,983 --> 00:03:30,582
+It's built for mobile too.
+
+45
+00:03:30,582 --> 00:03:36,855
+Touch the screen and you get a thumbstick, action buttons, and a rotary dial you spin with your thumb.
+
+46
+00:03:38,083 --> 00:03:42,115
+Echoes of the Dead Channel. You can only see them by tuning in.
+
