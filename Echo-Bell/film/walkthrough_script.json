@@ -1,0 +1,20 @@
+{
+  "voice": "Microsoft David Desktop",
+  "rate": -1,
+  "lead": 0.45,
+  "tail": 0.9,
+  "segments": [
+    {"id": "intro",   "min": 9.0,  "text": "This is Echo Bell, a deep ocean salvage game for PC and mobile. You pilot a brass diving bell down a shifting canyon, where the only way to see is to listen."},
+    {"id": "barge",   "min": 10.0, "text": "Between dives you return to the salvage barge. Pick a contract, spend your credits on hull, battery, quiet thruster and claw upgrades, and keep up with your lease. Every wreck you clear can reveal a missing log from the U S S Caldera."},
+    {"id": "brief",   "min": 9.0,  "text": "Every dive begins with a briefing. Here, two black boxes are sealed inside a sunken freighter, with Siren Jellies drifting along the approach. Heavy cargo makes you sink, so plan your trim."},
+    {"id": "cockpit", "min": 13.0, "text": "Inside the bell, everything is a gauge or a switch. Depth and hull are on the left, oxygen and battery below, and four breakers power the thrusters, floodlights, sonar and oxygen scrubber. The noise meter shows how loudly you are calling to the deep."},
+    {"id": "sonar",   "min": 13.0, "text": "The water is pitch black, so you ping to see. A wide ping maps everything around you, but it is loud. A narrow ping lights up only what you aim at, and it is nearly silent."},
+    {"id": "claw",    "min": 14.0, "text": "The hydraulic claw cuts chains, pries open rusted hatches and grabs salvage. Every kilo you carry changes your buoyancy, so watch the hover mark on the gauge, and flood or pump your ballast to stay in control."},
+    {"id": "eel",     "min": 15.0, "text": "The Echo-Eater hunts by sound alone. A loud ping will wake it, and it will come straight for you. Hit silent running, kill the power, and drift. If you stay quiet, it loses you."},
+    {"id": "jelly",   "min": 11.0, "text": "Siren Jellies glow like valuable cargo, but their shock trips your breakers for ten seconds, leaving you blind, powerless, and sinking."},
+    {"id": "stalker", "min": 13.0, "text": "Deeper down, the Trench Stalker hunts heat and light. Run hot with the floodlights blazing and it will find you. Cut the power, and it cannot see you."},
+    {"id": "caldera", "min": 12.0, "text": "At the bottom of the canyon lies the wreck of the U S S Caldera. Recover its five missing logs, and find out what is listening down there."},
+    {"id": "surface", "min": 13.0, "text": "Surface before your air runs out. Cargo pays out credits, a ghost bonus rewards a dive where nothing woke, and your hull damage carries over to the next dive."},
+    {"id": "outro",   "min": 10.0, "text": "The first two zones are free to play, and the full game unlocks for three ninety nine. Echo Bell, Deep Ocean Salvage. Play it now on itch dot I O."}
+  ]
+}

@@ -1,0 +1,19 @@
+ECHO BELL (Deep Ocean Salvage) - Official Trailer
+
+The ocean is dark. Sound is your only light. And everything down here is listening.
+
+Pilot a brass diving bell down a shifting canyon. Ping the dark to see it - but every ping is a shout. Go silent, drift, and let the things that hunt by sound and heat pass you by.
+
+PLAY ECHO BELL (free demo, Windows PC; a mobile build is planned)
+GAME LINK: https://o2cool168.itch.io/echo-bell-deep-ocean-salvage
+(If this link ever changes, paste the new itch.io link here: <<PASTE ITCH.IO LINK>>)
+
+- Stealth by sound: wide pings map everything but wake the Echo-Eater; narrow pings are nearly silent
+- Tactile cockpit: breakers, analog gauges, a hydraulic claw, ballast and buoyancy
+- Salvage wrecks for credits, upgrade the bell, and recover the missing logs of the USS Caldera
+- Stylized low poly. Free to play the first two zones.
+
+Music: original score, no narration.
+Made in Godot 4 by O2cool168.
+
+#EchoBell #IndieGame #Godot #SurvivalGame #StealthGame #Submarine #LowPoly #itchio #IndieDev #Gamedev
