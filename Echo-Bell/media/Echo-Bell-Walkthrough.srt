@@ -1,0 +1,124 @@
+1
+00:00:00,450 --> 00:00:05,455
+This is Echo Bell, a deep ocean salvage game for PC and mobile.
+
+2
+00:00:05,455 --> 00:00:12,843
+You pilot a brass diving bell down a shifting canyon, where the only way to see is to listen.
+
+3
+00:00:14,183 --> 00:00:17,745
+Between dives you return to the salvage barge.
+
+4
+00:00:17,745 --> 00:00:26,725
+Pick a contract, spend your credits on hull, battery, quiet thruster and claw upgrades, and keep up with your lease.
+
+5
+00:00:26,725 --> 00:00:32,145
+Every wreck you clear can reveal a missing log from the U S S Caldera.
+
+6
+00:00:33,483 --> 00:00:36,306
+Every dive begins with a briefing.
+
+7
+00:00:36,306 --> 00:00:45,187
+Here, two black boxes are sealed inside a sunken freighter, with Siren Jellies drifting along the approach.
+
+8
+00:00:45,187 --> 00:00:49,006
+Heavy cargo makes you sink, so plan your trim.
+
+9
+00:00:50,350 --> 00:00:54,339
+Inside the bell, everything is a gauge or a switch.
+
+10
+00:00:54,339 --> 00:01:04,976
+Depth and hull are on the left, oxygen and battery below, and four breakers power the thrusters, floodlights, sonar and oxygen scrubber.
+
+11
+00:01:04,976 --> 00:01:09,747
+The noise meter shows how loudly you are calling to the deep.
+
+12
+00:01:11,083 --> 00:01:14,777
+The water is pitch black, so you ping to see.
+
+13
+00:01:14,777 --> 00:01:19,291
+A wide ping maps everything around you, but it is loud.
+
+14
+00:01:19,291 --> 00:01:25,036
+A narrow ping lights up only what you aim at, and it is nearly silent.
+
+15
+00:01:26,383 --> 00:01:32,161
+The hydraulic claw cuts chains, pries open rusted hatches and grabs salvage.
+
+16
+00:01:32,161 --> 00:01:42,195
+Every kilo you carry changes your buoyancy, so watch the hover mark on the gauge, and flood or pump your ballast to stay in control.
+
+17
+00:01:43,550 --> 00:01:46,732
+The Echo-Eater hunts by sound alone.
+
+18
+00:01:46,732 --> 00:01:52,034
+A loud ping will wake it, and it will come straight for you.
+
+19
+00:01:52,034 --> 00:01:56,099
+Hit silent running, kill the power, and drift.
+
+20
+00:01:56,099 --> 00:01:58,927
+If you stay quiet, it loses you.
+
+21
+00:02:00,283 --> 00:02:11,021
+Siren Jellies glow like valuable cargo, but their shock trips your breakers for ten seconds, leaving you blind, powerless, and sinking.
+
+22
+00:02:12,383 --> 00:02:16,596
+Deeper down, the Trench Stalker hunts heat and light.
+
+23
+00:02:16,596 --> 00:02:21,205
+Run hot with the floodlights blazing and it will find you.
+
+24
+00:02:21,205 --> 00:02:24,146
+Cut the power, and it cannot see you.
+
+25
+00:02:25,483 --> 00:02:30,257
+At the bottom of the canyon lies the wreck of the U S S Caldera.
+
+26
+00:02:30,257 --> 00:02:35,701
+Recover its five missing logs, and find out what is listening down there.
+
+27
+00:02:37,483 --> 00:02:40,026
+Surface before your air runs out.
+
+28
+00:02:40,026 --> 00:02:49,581
+Cargo pays out credits, a ghost bonus rewards a dive where nothing woke, and your hull damage carries over to the next dive.
+
+29
+00:02:50,917 --> 00:02:58,285
+The first two zones are free to play, and the full game unlocks for three ninety nine.
+
+30
+00:02:58,285 --> 00:03:00,856
+Echo Bell, Deep Ocean Salvage.
+
+31
+00:03:00,856 --> 00:03:03,255
+Play it now on itch dot I O.
+

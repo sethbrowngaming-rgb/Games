@@ -1,0 +1,32 @@
+ECHO BELL (Deep Ocean Salvage) - Gameplay Walkthrough with Narration
+
+A narrated tour of the free Echo Bell demo: the salvage barge, the cockpit, wide and narrow sonar, the claw, and the three things that hunt in the deep - the Echo-Eater, the Siren Jelly and the Trench Stalker.
+
+PLAY ECHO BELL (free demo, Windows PC; a mobile build is planned)
+GAME LINK: https://o2cool168.itch.io/echo-bell-deep-ocean-salvage
+(If this link ever changes, paste the new itch.io link here: <<PASTE ITCH.IO LINK>>)
+
+CHAPTERS
+0:00  What is Echo Bell
+0:14  The salvage barge: contracts, upgrades, lease
+0:33  Dive briefing
+0:50  The cockpit: gauges, breakers, noise
+1:11  Wide vs narrow sonar pings
+1:26  The claw, cargo and buoyancy
+1:43  Echo-Eater: go silent and drift
+2:00  Siren Jelly EMP
+2:12  Trench Stalker: cut the power
+2:25  The wreck of the USS Caldera
+2:37  Surfacing and the debrief
+2:50  Free first two zones + where to play
+
+HOW IT PLAYS
+- Ping to see, go silent to hide. A wide ping maps the canyon but is loud; a narrow ping is almost silent.
+- Four breakers (propulsion, floodlights, sonar, oxygen scrubber) are your power budget. Heat and light draw the Trench Stalker.
+- Cargo makes the bell heavy. Watch the HOVER mark on the buoyancy gauge.
+- Surface before the oxygen runs out. A ghost bonus pays out when nothing woke.
+
+Everything in this video is real in-engine gameplay footage from the demo, recorded in Godot 4. Captions are in the subtitle file walkthrough.srt (upload it as the English captions track).
+Made by O2cool168.
+
+#EchoBell #Walkthrough #Gameplay #IndieGame #Godot #SurvivalGame #StealthGame #Submarine #itchio

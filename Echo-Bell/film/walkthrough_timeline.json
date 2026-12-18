@@ -1,0 +1,89 @@
+{
+ "segments": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "dur": 13.733,
+   "narr": 12.393,
+   "lead": 0.45
+  },
+  {
+   "id": "barge",
+   "start": 13.733,
+   "dur": 19.3,
+   "narr": 17.961,
+   "lead": 0.45
+  },
+  {
+   "id": "brief",
+   "start": 33.033,
+   "dur": 16.867,
+   "narr": 15.522,
+   "lead": 0.45
+  },
+  {
+   "id": "cockpit",
+   "start": 49.9,
+   "dur": 20.733,
+   "narr": 19.397,
+   "lead": 0.45
+  },
+  {
+   "id": "sonar",
+   "start": 70.633,
+   "dur": 15.3,
+   "narr": 13.952,
+   "lead": 0.45
+  },
+  {
+   "id": "claw",
+   "start": 85.933,
+   "dur": 17.167,
+   "narr": 15.812,
+   "lead": 0.45
+  },
+  {
+   "id": "eel",
+   "start": 103.1,
+   "dur": 16.733,
+   "narr": 15.377,
+   "lead": 0.45
+  },
+  {
+   "id": "jelly",
+   "start": 119.833,
+   "dur": 12.1,
+   "narr": 10.738,
+   "lead": 0.45
+  },
+  {
+   "id": "stalker",
+   "start": 131.933,
+   "dur": 13.1,
+   "narr": 11.763,
+   "lead": 0.45
+  },
+  {
+   "id": "caldera",
+   "start": 145.033,
+   "dur": 12.0,
+   "narr": 10.218,
+   "lead": 0.45
+  },
+  {
+   "id": "surface",
+   "start": 157.033,
+   "dur": 13.433,
+   "narr": 12.098,
+   "lead": 0.45
+  },
+  {
+   "id": "outro",
+   "start": 170.467,
+   "dur": 13.7,
+   "narr": 12.338,
+   "lead": 0.45
+  }
+ ],
+ "total": 184.167
+}
