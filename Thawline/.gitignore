@@ -1,0 +1,7 @@
+.godot/
+_media/
+_package/
+_ref/
+build/
+override.cfg
+*.avi

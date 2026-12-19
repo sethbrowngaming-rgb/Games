@@ -1,0 +1,67 @@
+[
+ {
+  "name": "w01-intro",
+  "chapter": "Intro",
+  "text": "This is Thawline, a survival horror game about melting ancient ice to stay alive, while something beneath it listens. You are a lone expedition driver, stranded in an endless polar whiteout."
+ },
+ {
+  "name": "w02-rig",
+  "chapter": "Your Snowcat and the gauges",
+  "text": "Your Snowcat is home. Its furnace keeps you warm, but it eats fuel. In the corner you can see your body heat, stamina, furnace fuel, and Resonance. The acoustic dial at the bottom shows how loud you are."
+ },
+ {
+  "name": "w03-probe",
+  "chapter": "Probe the snow",
+  "text": "To find fuel, thump the snow with your acoustic probe. The pulse reveals buried ice cores, glowing blue. But every thump is noise, and noise carries."
+ },
+ {
+  "name": "w04-drill",
+  "chapter": "Drill a core",
+  "text": "Hold the drill key to pull a core out of the ice. Drilling is loud, and the needle climbs. Pick your moment."
+ },
+ {
+  "name": "w05-thaw",
+  "chapter": "Thaw it: the core loop",
+  "text": "Carry the core back and feed it to the furnace. That is the Thaw Haunt loop. Burning ice gives you heat, and B T U. But it raises Resonance, and every core you thaw wakes the trapped echoes of a vanished expedition. Some cores hold black boxes, which give you Archive Data."
+ },
+ {
+  "name": "w06-static",
+  "chapter": "The Static",
+  "text": "The first echo is the Static, a blind stalker that hunts by sound. It cannot see you. Stand still, stay quiet, and it will only follow your noise."
+ },
+ {
+  "name": "w07-flare",
+  "chapter": "Signal flares",
+  "text": "When it gets close, fire a signal flare. The burst blinds it and buys you time. Flares cost B T U to craft, so spend them wisely."
+ },
+ {
+  "name": "w08-shroud",
+  "chapter": "The dampening shroud",
+  "text": "The dampening shroud muffles the furnace. The rig goes silent, and cold. It is your hiding place, and it costs you heat."
+ },
+ {
+  "name": "w09-walker",
+  "chapter": "The Frost-Walker",
+  "text": "Push Resonance into the red, and the Frost-Walker appears. It does not need to hear you. Stay near the rig, throw the shroud, and go quiet until it passes."
+ },
+ {
+  "name": "w10-mimic",
+  "chapter": "The Mimic Flare",
+  "text": "Not every light is a friend. The Mimic Flare looks like an expedition beacon, but it is a decoy, meant to lure you away from the rig. Fire your own flare to check it."
+ },
+ {
+  "name": "w11-storm",
+  "chapter": "Storms",
+  "text": "Storms roll in on a timer. They drain your body heat faster and swallow the horizon. Get back to the Snowcat, and burn something."
+ },
+ {
+  "name": "w12-relay",
+  "chapter": "Repair the relay",
+  "text": "Collect two pieces of Archive Data, and carry them to the radio relay. At the terminal you can spend Archive Data on upgrades, or power the relay and light the beacon. Relay one is repaired. Four more wait, before the Central Borehole."
+ },
+ {
+  "name": "w13-outro",
+  "chapter": "Outro",
+  "text": "This free demo covers the first relay. Thawline is coming to PC and mobile. Play the demo free on itch dot io. And remember: everything you thaw, wakes something up."
+ }
+]

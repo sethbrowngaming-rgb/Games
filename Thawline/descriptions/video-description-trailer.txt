@@ -1,0 +1,24 @@
+THAWLINE | Official Trailer (Free Demo)
+
+PLAY THE FREE DEMO: https://o2cool168.itch.io/thawline
+
+Survive an endless polar whiteout by melting ancient ice cores to fuel your snowcat, while everything you thaw wakes the trapped echoes of a vanished expedition.
+
+THAWLINE is a low-poly survival horror game about warmth, noise and the price of both. Burn ice to stay alive. Keep your Resonance down. Silence the dead.
+
+- Thaw-Haunt: burning ice gives you heat and BTU, and raises Resonance
+- Acoustic survival: every step, drill and thump makes noise
+- Echoes that hunt by sound: the Static, the Frost-Walker, the Mimic Flare
+- Signal flares, a dampening shroud and a thermal drill
+- A diegetic rig: gauges live on your suit and your machine
+- PC now, mobile next. Free demo: Sector 1 / Relay 1
+
+Want to see how it plays? Watch the narrated walkthrough on this channel.
+
+GAME LINK (free): https://o2cool168.itch.io/thawline
+
+Trailer: music only, recorded in-engine from the real game. Music is original and was synthesized in code.
+
+Made by O2cool168 in Godot 4.7.
+
+#Thawline #IndieGame #HorrorGame #SurvivalHorror #Godot #GodotEngine #Gamedev #Itchio #LowPoly #IndieDev
