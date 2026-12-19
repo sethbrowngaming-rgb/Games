@@ -1,0 +1,16 @@
+[
+ {"name": "t01-open",    "dur": 5.0},
+ {"name": "t02-probe",   "dur": 4.0},
+ {"name": "t03-drill",   "dur": 3.5},
+ {"name": "t04-carry",   "dur": 3.5},
+ {"name": "t05-furnace", "dur": 4.5},
+ {"name": "t06-static",  "dur": 4.0},
+ {"name": "t07-flare",   "dur": 3.5},
+ {"name": "t08-shroud",  "dur": 4.0},
+ {"name": "t09-mimic",   "dur": 3.5},
+ {"name": "t10-walker",  "dur": 4.5},
+ {"name": "t11-storm",   "dur": 3.5},
+ {"name": "t12-relay",   "dur": 4.0},
+ {"name": "t13-title",   "dur": 5.5},
+ {"name": "t14-end",     "dur": 4.5}
+]

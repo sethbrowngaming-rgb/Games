@@ -1,0 +1,215 @@
+1
+00:00:00,700 --> 00:00:06,752
+This is Thawline, a survival horror game about
+melting ancient ice to stay alive,
+
+2
+00:00:06,802 --> 00:00:09,388
+while something beneath it listens.
+
+3
+00:00:09,438 --> 00:00:14,812
+You are a lone expedition driver, stranded
+in an endless polar whiteout.
+
+4
+00:00:16,560 --> 00:00:18,216
+Your Snowcat is home.
+
+5
+00:00:18,266 --> 00:00:21,872
+Its furnace keeps you warm,
+but it eats fuel.
+
+6
+00:00:21,922 --> 00:00:28,289
+In the corner you can see your body heat,
+stamina, furnace fuel, and Resonance.
+
+7
+00:00:28,339 --> 00:00:32,757
+The acoustic dial at the bottom
+shows how loud you are.
+
+8
+00:00:34,510 --> 00:00:39,237
+To find fuel, thump the snow with
+your acoustic probe.
+
+9
+00:00:39,287 --> 00:00:43,571
+The pulse reveals buried ice
+cores, glowing blue.
+
+10
+00:00:43,621 --> 00:00:47,463
+But every thump is noise, and
+noise carries.
+
+11
+00:00:49,210 --> 00:00:53,405
+Hold the drill key to pull a
+core out of the ice.
+
+12
+00:00:53,455 --> 00:00:56,870
+Drilling is loud, and the needle climbs.
+
+13
+00:00:56,920 --> 00:00:58,343
+Pick your moment.
+
+14
+00:01:00,090 --> 00:01:03,811
+Carry the core back and feed
+it to the furnace.
+
+15
+00:01:03,861 --> 00:01:06,057
+That is the Thaw-Haunt loop.
+
+16
+00:01:06,107 --> 00:01:08,945
+Burning ice gives you heat, and BTU.
+
+17
+00:01:08,995 --> 00:01:15,203
+But it raises Resonance, and every core you
+thaw wakes the trapped echoes of a
+
+18
+00:01:15,253 --> 00:01:16,808
+vanished expedition.
+
+19
+00:01:16,858 --> 00:01:21,381
+Some cores hold black boxes, which
+give you Archive Data.
+
+20
+00:01:23,130 --> 00:01:29,053
+The first echo is the Static, a blind
+stalker that hunts by sound.
+
+21
+00:01:29,103 --> 00:01:30,683
+It cannot see you.
+
+22
+00:01:30,733 --> 00:01:36,113
+Stand still, stay quiet, and it will
+only follow your noise.
+
+23
+00:01:37,860 --> 00:01:41,649
+When it gets close, fire a signal flare.
+
+24
+00:01:41,699 --> 00:01:45,297
+The burst blinds it and buys you time.
+
+25
+00:01:45,347 --> 00:01:49,808
+Flares cost BTU to craft, so
+spend them wisely.
+
+26
+00:01:51,560 --> 00:01:55,185
+The dampening shroud muffles the furnace.
+
+27
+00:01:55,235 --> 00:01:57,875
+The rig goes silent, and cold.
+
+28
+00:01:57,925 --> 00:02:02,088
+It is your hiding place, and
+it costs you heat.
+
+29
+00:02:03,840 --> 00:02:08,764
+Push Resonance into the red, and the
+Frost-Walker appears.
+
+30
+00:02:08,814 --> 00:02:11,252
+It does not need to hear you.
+
+31
+00:02:11,302 --> 00:02:16,912
+Stay near the rig, throw the shroud, and
+go quiet until it passes.
+
+32
+00:02:18,660 --> 00:02:20,822
+Not every light is a friend.
+
+33
+00:02:20,872 --> 00:02:27,222
+The Mimic Flare looks like an expedition
+beacon, but it is a decoy, meant to lure
+
+34
+00:02:27,272 --> 00:02:28,960
+you away from the rig.
+
+35
+00:02:29,010 --> 00:02:31,488
+Fire your own flare to check it.
+
+36
+00:02:33,240 --> 00:02:35,392
+Storms roll in on a timer.
+
+37
+00:02:35,442 --> 00:02:40,221
+They drain your body heat faster
+and swallow the horizon.
+
+38
+00:02:40,271 --> 00:02:43,948
+Get back to the Snowcat, and
+burn something.
+
+39
+00:02:45,700 --> 00:02:51,276
+Collect two pieces of Archive Data, and
+carry them to the radio relay.
+
+40
+00:02:51,326 --> 00:02:58,028
+At the terminal you can spend Archive Data on
+upgrades, or power the relay and light
+
+41
+00:02:58,078 --> 00:02:58,912
+the beacon.
+
+42
+00:02:58,962 --> 00:03:00,680
+Relay one is repaired.
+
+43
+00:03:00,730 --> 00:03:04,217
+Four more wait, before the
+Central Borehole.
+
+44
+00:03:05,970 --> 00:03:09,354
+This free demo covers the first relay.
+
+45
+00:03:09,404 --> 00:03:12,607
+Thawline is coming to PC and mobile.
+
+46
+00:03:12,657 --> 00:03:15,318
+Play the demo free on itch.io.
+
+47
+00:03:15,368 --> 00:03:16,492
+And remember:
+
+48
+00:03:16,542 --> 00:03:20,107
+everything you thaw, wakes something up.

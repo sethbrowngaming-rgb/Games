@@ -1,0 +1,32 @@
+THAWLINE | Narrated Walkthrough (Free Demo)
+
+PLAY THE FREE DEMO: https://o2cool168.itch.io/thawline
+
+A guided tour of the first relay in THAWLINE, a low-poly survival horror game where you melt ancient ice cores to survive a polar whiteout, and every core you thaw wakes the echoes of a vanished expedition. All footage is recorded in-engine from the real game.
+
+GAME LINK (free): https://o2cool168.itch.io/thawline
+
+CHAPTERS
+0:00 Intro
+0:15 Your Snowcat and the gauges
+0:33 Probe the snow
+0:48 Drill a core
+0:59 Thaw it: the core loop
+1:22 The Static
+1:37 Signal flares
+1:50 The dampening shroud
+2:03 The Frost-Walker
+2:17 The Mimic Flare
+2:32 Storms
+2:45 Repair the relay
+3:05 Outro
+
+CONTROLS
+WASD / arrows: move   Shift: run   Space or T: probe thump   Hold E: drill / feed furnace / use terminal
+F: fire flare   C: craft flare (30 BTU)   G: shroud on/off   Q / R or right mouse: camera   Enter / Esc / H: start / pause / help
+
+Closed captions are available (SRT file in the download package).
+
+Free demo: Sector 1 / Relay 1. PC now, mobile next. Made by O2cool168 in Godot 4.7.
+
+#Thawline #IndieGame #HorrorGame #SurvivalHorror #Godot #GodotEngine #Gamedev #Itchio #GameplayWalkthrough #IndieDev
