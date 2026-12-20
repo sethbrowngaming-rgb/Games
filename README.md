@@ -9,5 +9,6 @@ how a game's code is put together and learn from it. Feel free to read, run and 
 | [Sub-Zero Signal](Sub-Zero-Signal/) | Survival horror at a 1984 polar station: tune an analog radio to find the evacuation cipher while hiding your heat from Frost-Wraiths. Includes a trailer and a narrated walkthrough. | Godot 4.7 |
 | [Echoes of the Dead Channel](Echoes-of-the-Dead-Channel/) | Survival horror in a flooded broadcast station: the things hunting you are only visible when your radio is tuned to them. Includes a trailer and a narrated walkthrough. | Godot 4.7 |
 | [Tidebreak Courier](Tidebreak-Courier/) | Low-poly ocean survival sim: trim the sail to the wind, ride out gales without capsizing, and deliver mail and salvage between islands. Includes a trailer, a narrated walkthrough and a Windows build. | Godot 4.7 |
+| [Thawline](Thawline/) | Survival horror in a polar whiteout: burn ancient ice cores to fuel your snowcat, but every core you thaw wakes the echoes of a vanished expedition. Includes a trailer and a narrated walkthrough. | Godot 4.7 |
 
 More demos will be added here as I make them.
