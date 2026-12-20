@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "bpm": 120,
+  "shots": [
+    {"id": "open",    "dur": 5.0},
+    {"id": "descent", "dur": 5.0},
+    {"id": "reveal",  "dur": 4.0},
+    {"id": "chase",   "dur": 3.5},
+    {"id": "eel",     "dur": 4.5},
+    {"id": "silent",  "dur": 3.5},
+    {"id": "jelly",   "dur": 3.5},
+    {"id": "stalker", "dur": 4.0},
+    {"id": "claw",    "dur": 3.5},
+    {"id": "caldera", "dur": 4.0},
+    {"id": "glass",   "dur": 3.0},
+    {"id": "hatch",   "dur": 3.0},
+    {"id": "surface", "dur": 3.5},
+    {"id": "title",   "dur": 5.5},
+    {"id": "end",     "dur": 4.5}
+  ]
+}
