@@ -1,0 +1,118 @@
+{
+  "title": "Tidebreak Courier - walkthrough narration",
+  "pad": 1.6,
+  "beats": [
+    {
+      "id": "intro",
+      "min": 9.0,
+      "text": "Welcome to Tidebreak Courier, a low-poly ocean survival simulator. You pilot a rickety mail skiff across a shifting archipelago, and this is the free demo.",
+      "beat": "intro",
+      "offset": 0.0
+    },
+    {
+      "id": "contracts",
+      "min": 14.0,
+      "text": "Every run starts in port. The job board lists one to three contracts, each with a destination, a cargo weight and fragility, and a time window. Fresh medicine is fragile and pays well. Clockwork parts are rugged. I'll take both, since they're headed to the same cove.",
+      "beat": "contracts",
+      "offset": 0.0
+    },
+    {
+      "id": "rig",
+      "min": 15.0,
+      "text": "Next is Rig and Prep. Your crates sit in slots on the deck, and where you stow them matters. Heavy cargo, low and central, keeps the skiff steady. Stack it high and every gust becomes a capsize risk. Ballast trades a little speed for a lot of steadiness.",
+      "beat": "rig",
+      "offset": 0.0
+    },
+    {
+      "id": "upgrades",
+      "min": 9.0,
+      "text": "Brass and salvage scrap buy upgrades: a storm sail, keel weights, hull plates, an electric bilge pump, a bigger cargo bay, a longer winch, and extra flares.",
+      "beat": "upgrades",
+      "offset": 0.0
+    },
+    {
+      "id": "depart",
+      "min": 9.0,
+      "text": "Time to set sail. You steer with the rudder, A and D, and trim the sail with Q and E. The two controls are independent, and you tune both in real time.",
+      "beat": "depart",
+      "offset": 0.0
+    },
+    {
+      "id": "trim",
+      "min": 16.0,
+      "text": "The compass shows the wind, and the red no-go zone, where your sail cannot catch any air. The trim dial shows the green sweet spot for your heading. Keep the needle in the green and the momentum gauge fills. New sailors can leave Auto-Trim Assist on, and learn the wind at their own pace.",
+      "beat": "trim",
+      "offset": 0.0
+    },
+    {
+      "id": "heel",
+      "min": 14.0,
+      "text": "Wind is the engine, and also the danger. Over-trim in a gust and the skiff heels hard. Past the warning line your cargo starts to shift, and keep pushing and you capsize. Ease the sail to dump the gust, or chain gusts together for a burst of speed.",
+      "beat": "heel",
+      "offset": 0.0
+    },
+    {
+      "id": "weather",
+      "min": 11.0,
+      "text": "The weather shifts in real time, through calm trades, squall season, and gale surges. Watch the barometer. The needle drops before a Siren Squall hits, giving you a moment to reef the sail, or turn away.",
+      "beat": "weather",
+      "offset": 0.0
+    },
+    {
+      "id": "hazards",
+      "min": 20.0,
+      "text": "Wrecks scattered across the reefs hold salvage scrap. Park beside one and hold the winch to haul it aboard. But Tide-Jaw crabs guard the shallows and will snap at the hull. Drifting ghost-logs and barnacle leeches wear you down too, so keep a patch kit and the bilge pump handy.",
+      "beat": "hazards",
+      "offset": 0.0
+    },
+    {
+      "id": "fog",
+      "min": 9.0,
+      "text": "Fog banks can swallow a harbor whole. Fire a flare to part the fog and light the pier beacon, then feel your way in.",
+      "beat": "fog",
+      "offset": 0.0
+    },
+    {
+      "id": "dock",
+      "min": 16.0,
+      "text": "Docking is a soft touch. Come in slowly, below one point four meters per second, and fragile crates arrive intact.",
+      "beat": "dock",
+      "offset": 0.0
+    },
+    {
+      "id": "dock_b",
+      "beat": "dock",
+      "offset": 10.5,
+      "min": 0,
+      "text": "Let the sail luff to bleed off speed, and the pier fenders will do the rest. Arrive too fast, and the crates will pay for it."
+    },
+    {
+      "id": "dock_c",
+      "beat": "dock",
+      "offset": 24.0,
+      "min": 0,
+      "text": "Slip inside the docking ring below that speed, hold steady for a moment, and the delivery counts."
+    },
+    {
+      "id": "payout",
+      "min": 11.0,
+      "text": "Each delivery is graded from S to C on cargo condition and time, and paid in Shell-Brass. A gentle docking adds ten percent. Any salvage scrap you hauled in is a second currency, for upgrades.",
+      "beat": "payout",
+      "offset": 0.0
+    },
+    {
+      "id": "progress",
+      "min": 13.0,
+      "text": "Back in port, spend your pay on upgrades and take new contracts. Your long-term goal is to restore the Outer Reef Beacon Network, by lighting five lighthouse islands, one season at a time.",
+      "beat": "progress",
+      "offset": 0.0
+    },
+    {
+      "id": "outro",
+      "min": 10.0,
+      "text": "That's Tidebreak Courier. Try the free demo, and unlock the full game for four ninety-nine. The link is in the description. Fair winds, captain.",
+      "beat": "outro",
+      "offset": 0.0
+    }
+  ]
+}
