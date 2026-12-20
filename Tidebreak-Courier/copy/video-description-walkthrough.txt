@@ -1,0 +1,27 @@
+Tidebreak Courier - Game Walkthrough (free demo)
+
+A narrated tour of Tidebreak Courier, a low-poly ocean survival sim: how contracts and cargo work, how to trim the sail against the wind, what makes a skiff capsize, and what the squalls, wrecks and fog banks do to a delivery run.
+
+Play the free demo: https://o2cool168.itch.io/tidebreak-courier
+
+Chapters
+0:00 Welcome
+0:14 Contracts at the port
+0:37 Rig and stow the cargo
+1:00 Upgrades
+1:15 Setting sail
+1:30 Reading the wind and trimming the sail
+1:52 Heel, cargo shift and capsizing
+2:13 Weather and the barometer
+2:32 Wrecks, crabs and salvage
+2:53 Fog banks and flares
+3:04 Docking gently
+3:40 Payout and grades
+3:57 Progress and the beacon network
+4:13 Wrap-up
+
+Controls: A/D rudder, Q/E sail trim, P pump, X patch, F flare, G winch, Z/C ballast.
+
+Everything in the game (meshes, textures, music, sound) is generated in code. Built with Godot 4. Source for the demo: https://github.com/sethbrowngaming-rgb/Games
+
+#TidebreakCourier #IndieGame #Godot #Walkthrough #SailingGame #IndieDev

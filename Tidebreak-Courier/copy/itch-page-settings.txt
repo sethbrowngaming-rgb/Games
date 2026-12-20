@@ -1,0 +1,14 @@
+Title: Tidebreak Courier
+Short description (100 chars): Trim the sail, read the wind, deliver the mail. A low-poly ocean survival sim. Free demo.
+Kind of project: Downloadable
+Release status: Prototype (or In development)
+Pricing: Free (demo). Add a paid unlock later if you want one.
+Genre: Simulation
+Tags: sailing, survival, low-poly, simulation, singleplayer, ocean, physics, relaxing, godot, stylized
+Platforms: Windows
+Languages: English
+Inputs: Keyboard, Touch screen
+Accessibility: Auto-Trim Assist, subtitles on the walkthrough video
+Community: Comments on (ask players where the wind felt unfair)
+Embed: put the trailer first, then the screenshots in order
+Cover image: Tidebreak-Courier-Cover-630x500.png
