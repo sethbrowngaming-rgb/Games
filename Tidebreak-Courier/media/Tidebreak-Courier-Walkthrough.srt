@@ -1,0 +1,270 @@
+1
+00:00:00,383 --> 00:00:05,480
+Welcome to Tidebreak Courier, a low-poly
+ocean survival simulator.
+
+2
+00:00:05,540 --> 00:00:10,247
+You pilot a rickety mail skiff across a
+shifting archipelago,
+
+3
+00:00:10,307 --> 00:00:12,278
+and this is the free demo.
+
+4
+00:00:13,950 --> 00:00:15,995
+Every run starts in port.
+
+5
+00:00:16,055 --> 00:00:21,719
+The job board lists one to three contracts,
+each with a destination,
+
+6
+00:00:21,779 --> 00:00:25,760
+a cargo weight and fragility, and a time
+window.
+
+7
+00:00:25,820 --> 00:00:29,128
+Fresh medicine is fragile and pays well.
+
+8
+00:00:29,188 --> 00:00:31,401
+Clockwork parts are rugged.
+
+9
+00:00:31,461 --> 00:00:35,947
+I'll take both, since they're headed to the
+same cove.
+
+10
+00:00:37,617 --> 00:00:39,308
+Next is Rig and Prep.
+
+11
+00:00:39,368 --> 00:00:45,144
+Your crates sit in slots on the deck, and
+where you stow them matters.
+
+12
+00:00:45,204 --> 00:00:49,563
+Heavy cargo, low and central, keeps the
+skiff steady.
+
+13
+00:00:49,623 --> 00:00:53,899
+Stack it high and every gust becomes a
+capsize risk.
+
+14
+00:00:53,959 --> 00:00:58,402
+Ballast trades a little speed for a lot of
+steadiness.
+
+15
+00:01:00,083 --> 00:01:10,960
+Brass and salvage scrap buy upgrades: a
+storm sail, keel weights, hull plates, an
+electric bilge pump, a bigger cargo bay,
+
+16
+00:01:11,020 --> 00:01:13,918
+a longer winch, and extra flares.
+
+17
+00:01:15,583 --> 00:01:16,996
+Time to set sail.
+
+18
+00:01:17,056 --> 00:01:22,799
+You steer with the rudder, A and D, and trim
+the sail with Q and E.
+
+19
+00:01:22,859 --> 00:01:28,428
+The two controls are independent, and you
+tune both in real time.
+
+20
+00:01:30,117 --> 00:01:33,787
+The compass shows the wind, and the red no-
+go zone,
+
+21
+00:01:33,847 --> 00:01:36,494
+where your sail cannot catch any air.
+
+22
+00:01:36,554 --> 00:01:40,737
+The trim dial shows the green sweet spot for
+your heading.
+
+23
+00:01:40,797 --> 00:01:44,980
+Keep the needle in the green and the
+momentum gauge fills.
+
+24
+00:01:45,040 --> 00:01:50,832
+New sailors can leave Auto-Trim Assist on,
+and learn the wind at their own pace.
+
+25
+00:01:52,517 --> 00:01:55,605
+Wind is the engine, and also the danger.
+
+26
+00:01:55,665 --> 00:01:59,147
+Over-trim in a gust and the skiff heels
+hard.
+
+27
+00:01:59,207 --> 00:02:05,681
+Past the warning line your cargo starts to
+shift, and keep pushing and you capsize.
+
+28
+00:02:05,741 --> 00:02:11,742
+Ease the sail to dump the gust, or chain
+gusts together for a burst of speed.
+
+29
+00:02:13,417 --> 00:02:17,847
+The weather shifts in real time, through
+calm trades,
+
+30
+00:02:17,907 --> 00:02:20,473
+squall season, and gale surges.
+
+31
+00:02:20,533 --> 00:02:22,168
+Watch the barometer.
+
+32
+00:02:22,228 --> 00:02:25,896
+The needle drops before a Siren Squall hits,
+
+33
+00:02:25,956 --> 00:02:30,217
+giving you a moment to reef the sail, or
+turn away.
+
+34
+00:02:31,883 --> 00:02:35,690
+Wrecks scattered across the reefs hold
+salvage scrap.
+
+35
+00:02:35,750 --> 00:02:39,557
+Park beside one and hold the winch to haul
+it aboard.
+
+36
+00:02:39,617 --> 00:02:44,226
+But Tide-Jaw crabs guard the shallows and
+will snap at the hull.
+
+37
+00:02:44,286 --> 00:02:48,530
+Drifting ghost-logs and barnacle leeches
+wear you down too,
+
+38
+00:02:48,590 --> 00:02:51,813
+so keep a patch kit and the bilge pump
+handy.
+
+39
+00:02:53,483 --> 00:02:56,359
+Fog banks can swallow a harbor whole.
+
+40
+00:02:56,419 --> 00:03:02,548
+Fire a flare to part the fog and light the
+pier beacon, then feel your way in.
+
+41
+00:03:04,217 --> 00:03:06,247
+Docking is a soft touch.
+
+42
+00:03:06,307 --> 00:03:11,037
+Come in slowly, below one point four meters
+per second,
+
+43
+00:03:11,097 --> 00:03:13,912
+and fragile crates arrive intact.
+
+44
+00:03:14,717 --> 00:03:20,645
+Let the sail luff to bleed off speed, and
+the pier fenders will do the rest.
+
+45
+00:03:20,705 --> 00:03:24,427
+Arrive too fast, and the crates will pay for
+it.
+
+46
+00:03:28,217 --> 00:03:33,778
+Slip inside the docking ring below that
+speed, hold steady for a moment,
+
+47
+00:03:33,838 --> 00:03:35,652
+and the delivery counts.
+
+48
+00:03:40,117 --> 00:03:45,390
+Each delivery is graded from S to C on cargo
+condition and time,
+
+49
+00:03:45,450 --> 00:03:47,390
+and paid in Shell-Brass.
+
+50
+00:03:47,450 --> 00:03:50,223
+A gentle docking adds ten percent.
+
+51
+00:03:50,283 --> 00:03:55,807
+Any salvage scrap you hauled in is a second
+currency, for upgrades.
+
+52
+00:03:57,483 --> 00:04:02,376
+Back in port, spend your pay on upgrades and
+take new contracts.
+
+53
+00:04:02,436 --> 00:04:10,193
+Your long-term goal is to restore the Outer
+Reef Beacon Network, by lighting five
+lighthouse islands,
+
+54
+00:04:10,253 --> 00:04:11,818
+one season at a time.
+
+55
+00:04:13,483 --> 00:04:15,714
+That's Tidebreak Courier.
+
+56
+00:04:15,774 --> 00:04:21,670
+Try the free demo, and unlock the full game
+for four ninety-nine.
+
+57
+00:04:21,730 --> 00:04:24,511
+The link is in the description.
+
+58
+00:04:24,571 --> 00:04:26,343
+Fair winds, captain.
+
