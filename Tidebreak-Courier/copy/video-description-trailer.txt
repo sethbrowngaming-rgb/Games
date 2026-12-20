@@ -4,7 +4,7 @@ The archipelago is out of mail. Trim the sail, read the wind and deliver the car
 
 Tidebreak Courier is a low-poly ocean survival sim for PC and mobile. Pilot a rickety mail skiff, match your sail to the wind to fill the Momentum Gauge, and keep the crates from shifting when a gust heels you over.
 
-Play the free demo: <<PASTE ITCH.IO LINK>>
+Play the free demo: https://o2cool168.itch.io/tidebreak-courier
 
 In this trailer
 - Trim the sail and read the wind

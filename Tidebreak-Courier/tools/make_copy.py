@@ -8,7 +8,7 @@ import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "build", "copy")
 os.makedirs(OUT, exist_ok=True)
-LINK = "<<PASTE ITCH.IO LINK>>"
+LINK = "https://o2cool168.itch.io/tidebreak-courier"
 
 ITCH = """# Tidebreak Courier
 

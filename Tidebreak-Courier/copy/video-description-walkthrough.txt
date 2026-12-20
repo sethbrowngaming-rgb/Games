@@ -2,7 +2,7 @@ Tidebreak Courier - Game Walkthrough (free demo)
 
 A narrated tour of Tidebreak Courier, a low-poly ocean survival sim: how contracts and cargo work, how to trim the sail against the wind, what makes a skiff capsize, and what the squalls, wrecks and fog banks do to a delivery run.
 
-Play the free demo: <<PASTE ITCH.IO LINK>>
+Play the free demo: https://o2cool168.itch.io/tidebreak-courier
 
 Chapters
 0:00 Welcome
