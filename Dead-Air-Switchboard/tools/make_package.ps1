@@ -16,7 +16,8 @@ $game = "$b\release\$name-Windows.zip"
 Write-Zip $game @(@("$b\export\DeadAirSwitchboard.exe", 'DeadAirSwitchboard.exe'), @("$root\copy\game-readme.txt", 'README.txt')) 'Optimal'
 Copy-Item $game "$pkg\1-game" -Force
 Copy-Item "$b\video\$name-*" "$pkg\2-videos" -Force
-Copy-Item "$b\screenshots\*.png" "$pkg\3-screenshots" -Force
+# itch.io refuses images over 3 MB, and the film grain makes the PNGs bigger than that.
+Get-ChildItem "$b\screenshots\*.png" | ForEach-Object { & ffmpeg -v error -y -i $_.FullName -q:v 2 -pix_fmt yuvj444p "$pkg\3-screenshots\$($_.BaseName).jpg" }
 Copy-Item "$b\$name-Cover-630x500.png" "$pkg\4-cover" -Force
 Copy-Item "$root\copy\itch-description.html", "$root\copy\itch-description.md", "$root\copy\itch-page-settings.txt", "$root\copy\video-description-trailer.txt", "$root\copy\video-description-walkthrough.txt", "$root\copy\social-captions.txt" "$pkg\5-descriptions" -Force
 Copy-Item "$root\copy\upload-steps.txt" "$pkg\START-HERE.txt" -Force
