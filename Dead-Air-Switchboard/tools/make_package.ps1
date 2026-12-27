@@ -17,10 +17,11 @@ Write-Zip $game @(@("$b\export\DeadAirSwitchboard.exe", 'DeadAirSwitchboard.exe'
 Copy-Item $game "$pkg\1-game" -Force
 Copy-Item "$b\video\$name-*" "$pkg\2-videos" -Force
 # itch.io refuses images over 3 MB, and the film grain makes the PNGs bigger than that.
-Get-ChildItem "$b\screenshots\*.png" | ForEach-Object { & ffmpeg -v error -y -i $_.FullName -q:v 2 -pix_fmt yuvj444p "$pkg\3-screenshots\$($_.BaseName).jpg" }
+Get-ChildItem "$b\screenshots\*.png" | ForEach-Object { & ffmpeg.exe -v error -y -i $_.FullName -q:v 2 -pix_fmt yuvj444p "$pkg\3-screenshots\$($_.BaseName).jpg"; if ($LASTEXITCODE) { throw "ffmpeg failed on $($_.Name)" } }
 Copy-Item "$b\$name-Cover-630x500.png" "$pkg\4-cover" -Force
 Copy-Item "$root\copy\itch-description.html", "$root\copy\itch-description.md", "$root\copy\itch-page-settings.txt", "$root\copy\video-description-trailer.txt", "$root\copy\video-description-walkthrough.txt", "$root\copy\social-captions.txt" "$pkg\5-descriptions" -Force
 Copy-Item "$root\copy\upload-steps.txt" "$pkg\START-HERE.txt" -Force
+if ((Get-ChildItem "$pkg\3-screenshots\*.jpg").Count -lt 15) { throw 'screenshots are missing from the package' }
 $files = Get-ChildItem $pkg -Recurse -File
 $pairs = foreach ($f in $files) { , @($f.FullName, $f.FullName.Substring((Split-Path $pkg -Parent).Length + 1).Replace('\', '/')) }
 Write-Zip "$root\_package\$name-itch-package.zip" $pairs 'Fastest'
