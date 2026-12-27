@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# local build output and the itch.io package
+/build/
+/_package/
+# only exists while recording
+override.cfg

@@ -1,0 +1,19 @@
+Title: Dead Air: Switchboard
+Project URL (suggested): dead-air-switchboard
+Short description: You run a haunted 1975 mountain switchboard. Some of the voices on the line are people.
+Classification: Games
+Kind of project: Downloadable
+Release status: Prototype
+Pricing: No payments, or $0 or donate (this is a free demo)
+Uploads: Dead-Air-Switchboard-Windows.zip, tick Windows, tick "This file is a demo"
+Genre: Simulation
+Tags: horror, atmospheric, ghosts, retro, survival, point-and-click, singleplayer, godot, low-poly, psychological-horror
+Average session: About a half-hour
+Languages: English
+Inputs: Mouse, Keyboard
+Accessibility features: Subtitles
+AI generation disclosure: Yes. Tick the boxes for code, sound (caller voices are text-to-speech), graphics and text.
+Cover image: Dead-Air-Switchboard-Cover-630x500.png
+Gameplay video: the YouTube link to the trailer, once it is up
+Screenshots: upload in number order
+Community: Comments

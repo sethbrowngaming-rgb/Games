@@ -1,0 +1,11 @@
+DEAD AIR: SWITCHBOARD - ITCH.IO UPLOAD
+
+1. itch.io > Dashboard > Create new project.
+2. Fill in the fields from 5-descriptions\itch-page-settings.txt.
+3. Upload 1-game\Dead-Air-Switchboard-Windows.zip. Tick Windows and "This file is a demo".
+4. Switch the description box to HTML mode (the <> button) and paste
+   5-descriptions\itch-description.html. The .md file is the same text for reading.
+5. Cover: 4-cover. Screenshots: 3-screenshots, in number order.
+6. Save, set the page to Public, and send me the link.
+
+Both video descriptions have a [PASTE ITCH.IO LINK HERE] line waiting for it.

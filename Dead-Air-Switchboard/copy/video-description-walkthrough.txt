@@ -1,0 +1,28 @@
+Dead Air: Switchboard - Demo Walkthrough
+
+How to work a haunted switchboard: placing a caller on the map, spotting the dead ones, and staying warm until six o'clock.
+
+Play the free Windows demo: [PASTE ITCH.IO LINK HERE]
+
+Chapters
+0:00 The night shift
+0:11 Your first caller
+0:45 A ranger nobody has heard of
+1:13 "Say again?"
+1:35 The radio dish and the cold
+1:58 The Line-Crawler and the blackout
+2:15 The Drift
+2:27 The Echo
+2:47 The half-speed tape
+3:03 What happens if you let one in
+3:23 The Static Choir
+3:39 Pay and supplies
+3:49 Something on the dial
+
+Spoilers: this shows all four anomalies and one of the two hidden logs.
+
+Everything shown is captured from the game. Scenes were set up in advance so each one fits. The narration and the callers are text-to-speech.
+
+Made by O2cool168 in Godot 4. Source code: https://github.com/sethbrowngaming-rgb/Games
+
+#DeadAirSwitchboard #IndieGame #HorrorGame #Godot #IndieDev #AnalogHorror

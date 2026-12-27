@@ -1,0 +1,18 @@
+Dead Air: Switchboard - Official Trailer
+
+January 1975. A blizzard, a mountain relay station and four phone lines. You're the night operator. Patch the lost callers to safety, and cut off the ones who are already dead.
+
+Play the free Windows demo: [PASTE ITCH.IO LINK HERE]
+
+In the demo
+- Two nights at Station 9, with every caller voiced
+- Drag brass patch cables on an analog switchboard
+- Check callers on the oscilloscope, the compass, the radar, the ledger and a half-speed tape
+- Choose between a clear line and a warm room
+- Five endings
+
+Everything shown is captured from the game. Scenes were staged for the trailer.
+
+Made by O2cool168 in Godot 4. Source code: https://github.com/sethbrowngaming-rgb/Games
+
+#DeadAirSwitchboard #IndieGame #HorrorGame #Godot #IndieDev #AnalogHorror
