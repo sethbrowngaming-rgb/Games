@@ -1,9 +1,22 @@
 extends Node
 ## Film director. Drives the real game through the same pointer functions a player uses, and records
 ## stills, the walkthrough or the trailer. Situations are staged (calls placed on cue, meters set).
+## --portrait re-frames the trailer for phones (record it with tools/film_portrait.cfg).
 ##   --film --cut=stills|walk|trailer --shots=<dir> [--timeline=<json>] [--only=a,b]
 
 const W := 1920.0
+## Upright cameras: position, target, vertical field of view.
+const TALL := {
+	"desk": [Vector3(0, 8.6, 14.6), Vector3(0, 4.2, -1.0), 62.0],
+	"board": [Vector3(0, 6.2, 11.0), Vector3(0, 3.7, -2.6), 60.0],
+	"scope": [Vector3(-7.6, 5.4, 6.6), Vector3(-8.1, 4.5, -2.6), 56.0],
+	"tape": [Vector3(8.1, 5.2, 7.8), Vector3(8.5, 3.0, -2.6), 54.0],
+	"map": [Vector3(6.9, 11.2, 4.6), Vector3(6.9, 0.0, 2.3), 54.0],
+	"left": [Vector3(-3.5, 6.4, 5.5), Vector3(-14.0, 4.8, 1.2), 62.0],
+	"right": [Vector3(0.6, 6.8, 8.6), Vector3(15.0, 4.6, 3.6), 66.0],
+	"window": [Vector3(0.2, 8.6, 2.2), Vector3(-1.3, 9.3, -7.0), 56.0],
+	"title": [Vector3(4.0, 9.2, 17.5), Vector3(-0.6, 5.0, -3.0), 64.0],
+}
 var main
 var cut := "stills"
 var out := ""
@@ -56,6 +69,8 @@ func _ready() -> void:
 	cl.add_child(band)
 	card = _mk(cl, 92, 0.035)
 	card_sub = _mk(cl, 40, 0.16)
+	if main.args.has("portrait"):
+		_upright()
 	plan = {"walk": _walk, "trailer": _trailer, "stills": _stills}[cut].call()
 	if main.args.has("part"):
 		var at := 0
@@ -66,6 +81,26 @@ func _ready() -> void:
 		var keep: PackedStringArray = main.args.only.split(",")
 		plan = plan.filter(func(b): return keep.has(b.id))
 	print("FILM ", cut, " beats ", plan.size())
+
+func _upright() -> void:
+	main.view.tall = TALL
+	# keep words out of the strips that phone apps cover with their own buttons
+	band.anchor_bottom = 0.36
+	for l in [card, card_sub]:
+		l.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	card.anchor_top = 0.105
+	card.anchor_bottom = 0.105
+	card.add_theme_constant_override("line_spacing", -14)
+	card_sub.anchor_top = 0.17
+	card_sub.anchor_bottom = 0.17
+	var h: CanvasLayer = main.hud
+	h.toast.visible = false
+	h.sub_box.offset_left = -440
+	h.sub_box.offset_right = 440
+	h.sub_box.anchor_top = 0.8
+	h.sub_box.anchor_bottom = 0.8
+	for k in ["normal", "bold", "italics"]:
+		h.sub_label.add_theme_font_size_override(k + "_font_size", 40)
 
 func _mk(p: Node, sz: int, y: float) -> Label:
 	var l := Label.new()
@@ -214,9 +249,17 @@ func status(k: String, s: String) -> void:
 	main.view.refresh_papers()
 
 func title_card(a: String, b := "") -> void:
-	card.text = a
+	card.text = a if main.view.tall.is_empty() else _narrow(a, 16)
 	card_sub.text = b
 	card_want = 1.0
+
+func _narrow(s: String, most: int) -> String:   # break a title into lines by hand; auto-wrap was not reliable here
+	var lines: Array = [""]
+	for w in s.split(" "):
+		if lines[-1] != "" and lines[-1].length() + 1 + w.length() > most:
+			lines.append("")
+		lines[-1] += (" " if lines[-1] != "" else "") + w
+	return "\n".join(lines)
 
 func uncard() -> void:
 	card_want = 0.0
@@ -407,7 +450,7 @@ func _trailer() -> Array:
 		[1.0, func(): title_card("CUT THE LINE")],
 		[2.9, func(): uncard()]]})
 	p.append({"id": "heat", "len": 4.0, "acts": [
-		[0.0, func(): cutto.call(); clear(); main.hud.pointer_on = false; to = null; snap("board"); go("desk", 0.4); holding_temp = -10.0; main.sim.cold = 45.0; ring("teddy", 3); main.sim.answer(3)],
+		[0.0, func(): cutto.call(); clear(); main.hud.pointer_on = false; to = null; snap("board"); go("desk", 0.4); holding_temp = -10.0; main.sim.cold = 45.0 if main.view.tall.is_empty() else 34.0; ring("teddy", 3); main.sim.answer(3)],
 		[0.5, func(): title_card("HEAT OR SIGNAL. NOT BOTH.")],
 		[3.2, func(): uncard()]]})
 	p.append({"id": "choir", "len": 3.4, "acts": [

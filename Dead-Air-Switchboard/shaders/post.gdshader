@@ -19,7 +19,7 @@ void fragment() {
 	col *= 1.0 - smoothstep(0.12, 0.62, v) * (0.62 + dread * 0.3);
 	if (frost > 0.001) {
 		float e = max(abs(c.x), abs(c.y)) * 2.0;
-		vec2 q = uv * vec2(1.78, 1.0);
+		vec2 q = uv * vec2(SCREEN_PIXEL_SIZE.y / SCREEN_PIXEL_SIZE.x, 1.0);
 		q += (vec2(n2(q * 7.0), n2(q * 7.0 + 9.0)) - 0.5) * 0.10;
 		float n = (1.0 - abs(n2(q * 16.0) * 2.0 - 1.0)) * 0.45 + (1.0 - abs(n2(q.yx * 37.0 + 3.0) * 2.0 - 1.0)) * 0.35 + n2(q * 80.0) * 0.2;
 		float f = smoothstep(1.08 - frost * 0.5, 1.25 - frost * 0.35, e + n * 0.3 - 0.08);

@@ -31,6 +31,7 @@ const VIEWS := {
 
 var sim = null
 var cam: Camera3D
+var tall := {}      # camera set for upright film; empty in the game
 var kit := Kit.new()
 var picks: Array = []
 var bold: FontVariation
@@ -632,9 +633,10 @@ func go(v: String, speed := 6.0) -> void:
 
 func snap(v: String) -> void:
 	view = v
-	cam_pos = VIEWS[v][0]
-	cam_look = VIEWS[v][1]
-	cam_fov = VIEWS[v][2]
+	var c: Array = tall.get(v, VIEWS[v])
+	cam_pos = c[0]
+	cam_look = c[1]
+	cam_fov = c[2]
 
 func refresh_papers() -> void:
 	for k in paper_vp:
@@ -822,7 +824,7 @@ func rattle(a: float) -> void:
 	door.rotation_degrees.y = sin(time * 60.0) * a
 
 func _camera(dt: float) -> void:
-	var v: Array = VIEWS[view]
+	var v: Array = tall.get(view, VIEWS[view])
 	var k := 1.0 - exp(-dt * cam_speed)
 	cam_pos = cam_pos.lerp(v[0], k)
 	cam_look = cam_look.lerp(v[1], k)
@@ -836,4 +838,4 @@ func _camera(dt: float) -> void:
 	cam.look_at(cam_look + j * 0.6 + Vector3(sway.x * 0.8, -sway.y * 0.4, 0), Vector3.UP)
 	# keep the whole desk in frame on narrow screens
 	var asp := get_viewport().get_visible_rect().size.aspect()
-	cam.fov = cam_fov if asp >= 1.7 else rad_to_deg(2.0 * atan(tan(deg_to_rad(cam_fov) / 2.0) * 1.7 / maxf(asp, 0.5)))
+	cam.fov = cam_fov if asp >= 1.7 or not tall.is_empty() else rad_to_deg(2.0 * atan(tan(deg_to_rad(cam_fov) / 2.0) * 1.7 / maxf(asp, 0.5)))

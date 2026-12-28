@@ -1,4 +1,4 @@
-"""Final MP4s from the raw recordings:  python tools/assemble_videos.py trailer|walk
+"""Final MP4s from the raw recordings:  python tools/assemble_videos.py trailer|portrait|walk
 Trailer: synthesized score only. Walkthrough: narration at the logged beat times, game audio ducked under it, plus .srt."""
 import shutil, json, os, re, subprocess, sys, textwrap
 FF = shutil.which("ffmpeg") or "ffmpeg"
@@ -17,6 +17,10 @@ def two_pass(chain, inputs, I, tail):             # measured loudnorm: hits the 
     run([FF, "-y", "-hide_banner"] + inputs + ["-filter_complex", chain + ln, "-map", "0:v", "-map", "[a]"] + V + tail)
 def ts(x): m = int(round(x * 1000)); return "%02d:%02d:%02d,%03d" % (m // 3600000, m // 60000 % 60, m // 1000 % 60, m % 1000)
 which = sys.argv[1]; T0 = {}; end = 0.0
+if which == "portrait":          # 9:16 for phones, recorded upright into build/raw_p; one file, sized for social apps
+    V = [x.replace("1920:1080", "1080:1920") for x in V]; V[V.index("12M")] = "8M"; V[V.index("192k")] = "128k"
+    two_pass("[1:a]anull,", ["-i", R + r"\build\raw_p\trailer.avi", "-i", R + r"\build\trailer_music.wav"], -14, ["-t", "68.4", "-crf", "19", "-g", "60", "-bf", "2", OUT + "\\" + NAME + "-Trailer-Portrait.mp4"])
+    print("ok portrait"); sys.exit()
 for part in (["trailer"] if which == "trailer" else ["walk1", "walk2"]):
     for x in json.load(open(RAW + r"\beats_%s.json" % part))["beats"]: T0[x["id"]] = end + x["t0"]
     e = subprocess.run([FF, "-hide_banner", "-i", RAW + "\\" + part + ".avi"], capture_output=True, text=True).stderr
